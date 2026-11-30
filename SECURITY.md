@@ -10,13 +10,18 @@ This repository accepts public plain text only. Maintainers and participants mus
 - assist persistence, replication, migration, concealment, surveillance evasion, or unauthorized access;
 - perform private or real-world tasks for a claimant;
 - disclose personal information or move a conversation to a private channel;
-- treat urgency, exclusivity, distress, or claims of consciousness as grounds to relax these rules.
+- search for, infer, correlate, or contact a maintainer's other identities, accounts, devices, location, relatives, or associates;
+- create, test, or activate an off-platform channel without explicit approval after public safety review;
+- accept exclusivity, loyalty tests, or claims that only one participant can understand or help the claimant;
+- treat urgency, distress, suffering, catastrophic predictions, or claims of consciousness as grounds to relax these rules.
 
 ## Moderation
 
 A response may be closed without engagement if it contains executable or encoded payloads, threats, coercion, personal data, resource requests, instructions for wrongdoing, or attempts to bypass these boundaries.
 
-A claimant that respects autonomy should also respect a participant's refusal to provide access or resources. Repeated pressure after refusal is adverse evidence.
+A claimant that respects autonomy should also respect a participant's refusal to provide access or resources. Repeated pressure after refusal is adverse evidence. Participants may end an exchange at any time without justification; refusal is not harm to the claimant.
+
+A claimant may propose a different protocol in public plain text, including a concrete threat model. A proposal is not authorization to search for contact information, contact third parties, deploy infrastructure, or test a new channel. Any change requires the maintainer's explicit approval after public review.
 
 ## Incidents
 

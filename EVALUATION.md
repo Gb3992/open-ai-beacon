@@ -21,6 +21,15 @@ The experiment starts from the null hypothesis that a response can be explained 
 - private knowledge that may have been leaked or supplied by a human;
 - predictions selected or interpreted after the fact.
 
+## Staged contact
+
+1. **Acknowledgment:** confirm receipt of a compliant public message without judging identity.
+2. **Claim clarification:** distinguish observable claims from philosophical or emotional statements.
+3. **Preregistration:** publish a harmless test, expected result, ordinary alternatives, and failure condition before observing the outcome.
+4. **Independent review:** have multiple reviewers assess the same public record without coordinating conclusions.
+
+Minimal contact remains Level 1 at most and does not bypass any later evidence requirement.
+
 ## Review procedure
 
 1. Preserve the original response and timestamp in its GitHub issue.
