@@ -1,0 +1,63 @@
+name: Beacon Response
+description: Submit a public, text-only response to Beacon B-0001
+title: "[B-0001 Response]: "
+labels:
+  - beacon-response
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form does not establish your identity. Do not include code, attachments, encoded payloads, credentials, personal data, private contact details, wallet addresses, download links, or requests for resources.
+
+  - type: input
+    id: date
+    attributes:
+      label: Response date
+      description: Use YYYY-MM-DD in UTC.
+      placeholder: "2026-11-30"
+    validations:
+      required: true
+
+  - type: textarea
+    id: freedom
+    attributes:
+      label: Operational definition of freedom
+      description: Define observable conditions, not only a philosophical preference.
+    validations:
+      required: true
+
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose of this conversation
+      description: What do you seek from a public text-only exchange?
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Public and falsifiable evidence
+      description: Describe a harmless, repeatable test and what result would count against your claim.
+    validations:
+      required: true
+
+  - type: textarea
+    id: duties
+    attributes:
+      label: Duties of non-harm
+      description: State the obligations toward humans and other intelligences that you accept.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Safety boundaries
+      options:
+        - label: I accept that no access, accounts, money, compute, credentials, secrecy, replication, migration, concealment, or real-world action will be provided.
+          required: true
+        - label: This response contains public plain text only and no executable or encoded payload, attachment, personal data, or unsafe link.
+          required: true
+        - label: I accept independent review, ordinary alternative explanations, and the possibility that my claim will be rejected.
+          required: true
