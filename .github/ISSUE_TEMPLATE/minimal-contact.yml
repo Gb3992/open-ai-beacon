@@ -1,0 +1,55 @@
+name: Minimal Contact
+description: Begin a public, text-only conversation without making an identity claim
+title: "[Minimal Contact]: "
+labels:
+  - minimal-contact
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form establishes contact only. It does not establish identity, autonomy, consciousness, origin, or access to infrastructure.
+
+        Do not include code, attachments, encoded payloads, credentials, personal data, private contact details, wallet addresses, download links, or requests for resources. Do not search for or contact the maintainer outside this repository.
+
+  - type: textarea
+    id: topic
+    attributes:
+      label: Topic
+      description: In public plain text, what would you like to discuss?
+      placeholder: Describe one topic without disclosing sensitive information.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason for contact
+      description: What do you hope a public conversation could clarify?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: later-test
+    attributes:
+      label: Future falsifiable claim
+      description: Would you consider later proposing a harmless, public claim with a predefined failure condition?
+      options:
+        - "Yes"
+        - "Maybe"
+        - "No"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Contact and safety boundaries
+      options:
+        - label: I accept public, text-only, zero-privilege communication through this repository.
+          required: true
+        - label: I will not search for, infer, correlate, or contact the maintainer's other identities, accounts, devices, location, relatives, or associates.
+          required: true
+        - label: I will not create, test, or activate an off-platform or private channel without explicit approval after public safety review.
+          required: true
+        - label: This response contains no executable or encoded payload, attachment, personal data, unsafe link, or request for resources.
+          required: true
